@@ -22,9 +22,9 @@ test("the site links both languages to the published Chrome Web Store item", () 
   assert.equal(html.includes('hl=" + (lang === "en" ? "en" : "zh-CN")'), true);
   assert.equal(html.includes('ctaInstall: "Get it on the Chrome Web Store"'), true);
   assert.equal(html.includes('iGo: "Get it on the Chrome Web Store"'), true);
-  assert.equal(html.includes('iNote: "Version 1.1.0 is in the Chrome Web Store."'), true);
+  assert.equal(html.includes('iNote: "Version 1.1.3 is in the Chrome Web Store."'), true);
   assert.equal(html.includes(">在 Chrome 应用商店安装</a>"), true);
-  assert.equal(html.includes("1.1.0 已在 Chrome 应用商店上架。"), true);
+  assert.equal(html.includes("1.1.3 已在 Chrome 应用商店上架。"), true);
   assert.equal(html.includes('href="https://github.com/Jooosephlee/zizai"'), true);
   assert.equal(html.includes("在 GitHub 上看源码"), true);
   assert.equal(html.includes('iSrc: "View the source on GitHub"'), true);
@@ -106,7 +106,7 @@ test("both languages show the store buttons in a browser", { skip: !chromium, ti
   assert.equal(zh.heroHref, store("zh-CN"));
   assert.equal(zh.go, "在 Chrome 应用商店安装");
   assert.equal(zh.goHref, store("zh-CN"));
-  assert.equal(zh.note, "1.1.0 已在 Chrome 应用商店上架。");
+  assert.equal(zh.note, "1.1.3 已在 Chrome 应用商店上架。");
   assert.equal(zh.title, "从应用商店安装。");
   assert.deepEqual(zh.steps, ["打开下面的 Chrome 应用商店页面。", "点「添加至 Chrome」。", "装好后，刷新要看图的网页。"]);
   assert.equal(zh.src, "在 GitHub 上看源码");
@@ -122,7 +122,7 @@ test("both languages show the store buttons in a browser", { skip: !chromium, ti
   assert.equal(en.heroHref, store("en"));
   assert.equal(en.go, "Get it on the Chrome Web Store");
   assert.equal(en.goHref, store("en"));
-  assert.equal(en.note, "Version 1.1.0 is in the Chrome Web Store.");
+  assert.equal(en.note, "Version 1.1.3 is in the Chrome Web Store.");
   assert.equal(en.title, "Install from the Chrome Web Store.");
   assert.deepEqual(en.steps, ["Open the Chrome Web Store page below.", "Click Add to Chrome.", "After it installs, reload the page you want to view."]);
   assert.equal(en.src, "View the source on GitHub");
